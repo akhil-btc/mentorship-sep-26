@@ -1,0 +1,76 @@
+[
+  {
+    "id": "savings_vs_credit",
+    "title": "Savings or pay down credit card?",
+    "setup": "You have $500 of spare cash this month. You also have a $500 balance on a credit card at 18% APR. A savings account pays 4% APR.",
+    "options": [
+      "Put the $500 into savings",
+      "Use the $500 to pay off the credit card",
+      "Split it - half savings, half credit card"
+    ],
+    "facts_the_student_should_use": [
+      "Credit card rate is 18%, savings rate is 4%.",
+      "Paying off debt is a guaranteed return equal to the interest rate avoided.",
+      "There is no 'correct' answer that works in every situation, but the math heavily favors paying the higher-interest debt."
+    ]
+  },
+  {
+    "id": "car_cash_vs_finance",
+    "title": "Cash or finance the used car?",
+    "setup": "You have saved $8,000. You find a reliable used car for $8,000. You could pay cash. Or you could put down $2,000 and finance the remaining $6,000 over 3 years at 7% APR, leaving you with $6,000 in savings.",
+    "options": [
+      "Pay cash, start saving again from zero",
+      "Finance the car and keep the cash cushion",
+      "Pay half cash, finance half"
+    ],
+    "facts_the_student_should_use": [
+      "A loan at 7% means paying real interest every month.",
+      "Having a cash cushion protects against emergencies.",
+      "The tradeoff is: paying extra money for the car (interest) vs having a financial safety net."
+    ]
+  },
+  {
+    "id": "part_time_or_scholarship_prep",
+    "title": "Part-time job or study for a scholarship?",
+    "setup": "You have 10 extra hours a week. You could work a part-time job that pays $15/hour. Or you could spend those 10 hours preparing for a scholarship test that, if you win, pays $10,000 toward college tuition. Scholarship winners are about 1 in 20 applicants.",
+    "options": [
+      "Take the part-time job for guaranteed income",
+      "Study for the scholarship",
+      "Split the time between both"
+    ],
+    "facts_the_student_should_use": [
+      "The guaranteed income is $150 per week, about $7,800 per year.",
+      "The expected value of scholarship prep is roughly $500 ($10,000 x 1/20).",
+      "But the expected value calculation ignores skill improvement, confidence building, and the fact that the next scholarship is easier if you've prepped for one."
+    ]
+  },
+  {
+    "id": "emergency_or_invest",
+    "title": "Emergency fund or start investing?",
+    "setup": "You are 22, just got your first full-time job. You have $0 in savings. You can put aside $300 per month. Your options are: build a 3-month emergency fund first, start investing in a retirement account immediately, or split between the two.",
+    "options": [
+      "Build 3-month emergency fund first, then invest",
+      "Start investing immediately for maximum compounding time",
+      "Split the $300 between the two every month"
+    ],
+    "facts_the_student_should_use": [
+      "Investing early matters because of compounding - each year of early investment is roughly 2x more valuable than a year late in life.",
+      "Without an emergency fund, one unexpected car repair can put you in high-interest debt, undoing years of investing."
+    ]
+  },
+  {
+    "id": "rent_roommate",
+    "title": "Live alone or with a roommate?",
+    "setup": "You are deciding between two apartments. Apartment A is $1,400/month, lived in alone. Apartment B is $2,000/month, split with a roommate ($1,000/month for you). Your monthly take-home pay is $3,200.",
+    "options": [
+      "Rent Apartment A alone",
+      "Rent Apartment B with a roommate",
+      "Keep looking for something cheaper"
+    ],
+    "facts_the_student_should_use": [
+      "Financial advisors often suggest spending no more than about 30% of take-home pay on rent (~$960 here).",
+      "Apartment A is 44% of take-home pay, which is high.",
+      "Apartment B is 31% of take-home pay, close to the guideline, but introduces roommate risk."
+    ]
+  }
+]
